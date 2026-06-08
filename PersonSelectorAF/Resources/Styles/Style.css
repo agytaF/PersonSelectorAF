@@ -1,0 +1,15 @@
+﻿contentpage {
+    background-color: gray;
+}
+shell {
+    background-color: orange;
+}
+.Selectors {
+    width:300;
+}
+#TitleLabel {
+    font-style: bold;
+    font-size: 24;
+}
+
+

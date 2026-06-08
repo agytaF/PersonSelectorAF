@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PersonSelectorAF.Views.MainPage"
+             Title="MainPage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label 
+            StyleClass="PrimaryLabel"
+            Text="Losowanie Osób Do Odpowiedzi"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" 
+            StyleId="TitleLabel"/>
+            <Picker
+            class="Selectors"
+            x:Name="ClassPicker"
+            Title="Nazwa Klasy" />
+            
+                <Entry x:Name="NewClassEntry" Placeholder="Nowa klasa" class="Selectors"/>
+                <Button Text="Dodaj Klasę" Clicked="OnCreateClassClicked" StyleClass="Button" />
+            
+            <Label
+            x:Name="ClassNameLabel"
+            Text="Wczytana Klasa: "
+            />
+            <Button
+            StyleClass="Button"
+            Text="Wczytaj Klase"
+            Clicked="OnLoadClassClicked"
+            />
+            <Button
+            StyleClass="Button"
+            Text="Losuj Osobe Do Odpowiedzi"
+            Clicked="OnDrawPersonClicked"
+            />
+            <Label
+            x:Name="ClassList"
+            />
+            <Label
+            x:Name="ResultLabel"
+            Text="Wyniki Losowania"
+            />
+            <VerticalStackLayout x:Name="ClassEditorLayout" IsVisible="False" Spacing="12">
+                <BoxView/>
+                <Label Text="Dodawanie Ucznia"/>
+                <Entry x:Name="StudentNameEntry" Placeholder="Imie Ucznia"/>
+                <Button Text="Dodaj Ucznia" Clicked="OnAddStudentClicked" StyleClass="Button"/>
+                <BoxView/>
+                <Label Text="Lista uczniów:"/>
+                <VerticalStackLayout Spacing="8" x:Name="StudentListLayout">
+
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
